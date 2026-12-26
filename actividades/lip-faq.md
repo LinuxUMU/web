@@ -1,5 +1,6 @@
 ---
 layout: page
+title: LinuxUMU - Linux Install Party FAQ
 ---
 
 # PREGUNTAS FRECUENTES LINUX INSTALL PARTY

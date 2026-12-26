@@ -1,5 +1,6 @@
 ---
 layout: page
+title: LinuxUMU - Código de Conducta
 ---
 
 # Código de Conducta de LinuxUMU

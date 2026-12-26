@@ -1,5 +1,6 @@
 ---
 layout: page
+title: LinuxUMU - Calendario
 ---
 
 # Calendario de actividades

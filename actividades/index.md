@@ -1,5 +1,6 @@
 ---
 layout: page
+title: LinuxUMU - Actividades
 ---
 
 # Actividades
